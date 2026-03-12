@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.whl
+*.pyc
+
+# Data & Volumes (Crucial to ignore for monitoring stacks)
+prometheus_data/
+grafana_data/
+prometheus/data/
+alertmanager/data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.DS_Store
+
+# Nested repo (we copied it in, but we might want to keep it or manage it as a submodule)
+# entertainment-site-webpage/.git
